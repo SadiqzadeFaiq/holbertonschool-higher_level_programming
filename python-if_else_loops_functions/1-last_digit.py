@@ -6,9 +6,12 @@ if number > 0:
     if a > 5:
         print(f"Last digit of {number} is {a} and is greater than 5")
     elif a <= 5 and a != 0:
-        print(f"Last digit of {number} is {a} and is less than 6")
+        print(f"Last digit of {number} is {a} and is less than 6 and not 0")
     else:
         print(f"Last digit of {number} is {a} and is 0")
 else:
-    a = ((number * -1 ) % 10) * -1
-    print(f"Last digit of {number} is {a} and is less than 6")
+    if number % 10 != 0:
+        a = (number * -1) % 10 * -1
+        print(f"Last digit of {number} is {a} and is less than 6 and not 0")
+    else:
+        print(f"Last digit of {number} is 0 and is 0")
