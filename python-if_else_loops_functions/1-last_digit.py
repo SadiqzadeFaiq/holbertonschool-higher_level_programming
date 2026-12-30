@@ -10,5 +10,5 @@ if number > 0:
     else:
         print(f"Last digit of {number} is {a} and is 0")
 else:
-    a = (number % 10) * -1
+    a = ((number * -1 ) % 10) * -1
     print(f"Last digit of {number} is {a} and is less than 6")
