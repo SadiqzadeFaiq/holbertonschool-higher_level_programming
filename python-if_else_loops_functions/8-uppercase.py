@@ -6,4 +6,4 @@ def uppercase(str):
             a += chr(ord(a) - 32)
         else:
             a += i
-    print(a)
+    print("{}".format(a))
